@@ -96,16 +96,16 @@ export default function Landing() {
   }, [isNavigating, toggle, setLocation]);
 
   return (
-    <div 
+    <div
       className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden bg-gradient-to-br from-rose-50 via-pink-50 to-purple-50 px-4"
       onMouseMove={handleMouseMove}
     >
       {/* Simplified background - single gradient layer */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-pink-200/20 via-transparent to-transparent" />
-      
+
       {/* Optimized glowing aura - reduced to 1 layer with lower blur */}
       <motion.div
-        animate={{ 
+        animate={{
           scale: [1, 1.15, 1],
           opacity: [0.15, 0.25, 0.15],
         }}
@@ -123,8 +123,8 @@ export default function Landing() {
       {/* Reduced sparkles - only 10 instead of 20 */}
       <div className="absolute inset-0 pointer-events-none">
         {[...Array(10)].map((_, i) => (
-          <Sparkle 
-            key={`sparkle-${i}`} 
+          <Sparkle
+            key={`sparkle-${i}`}
             delay={i * 0.3}
             left={`${Math.random() * 100}%`}
             top={`${Math.random() * 100}%`}
@@ -133,7 +133,7 @@ export default function Landing() {
       </div>
 
       {/* Main content container with optimized 3D transforms */}
-      <motion.div 
+      <motion.div
         className="z-10 flex flex-col items-center text-center space-y-8 sm:space-y-12 md:space-y-14 max-w-2xl will-change-transform"
         style={{
           rotateX,
@@ -174,7 +174,7 @@ export default function Landing() {
           transition={{ duration: 1, delay: 0.4 }}
           className="space-y-4 sm:space-y-6"
         >
-          <motion.span 
+          <motion.span
             className="font-handwriting text-lg sm:text-2xl md:text-3xl text-transparent bg-clip-text bg-gradient-to-r from-pink-500 via-rose-500 to-purple-500 block leading-relaxed px-4"
             animate={{ opacity: [0.7, 1, 0.7] }}
             transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
@@ -183,7 +183,7 @@ export default function Landing() {
           </motion.span>
 
           <motion.div
-            animate={{ 
+            animate={{
               textShadow: [
                 "0 0 15px rgba(244, 114, 182, 0.1)",
                 "0 0 20px rgba(244, 114, 182, 0.15)",
@@ -201,7 +201,7 @@ export default function Landing() {
                   …
                 </motion.span>
               ) : (
-                name
+                "I love you ❤️"
               )}
             </h1>
           </motion.div>
@@ -241,7 +241,7 @@ export default function Landing() {
             {isHovering && (
               <motion.div
                 className="absolute inset-0 rounded-full bg-gradient-to-r from-pink-400/30 to-rose-400/30 will-change-transform"
-                animate={{ 
+                animate={{
                   scale: [1, 1.4, 1],
                   opacity: [0.5, 0, 0.5]
                 }}
@@ -252,7 +252,7 @@ export default function Landing() {
             {/* Main button - larger touch target for mobile */}
             <div className="relative z-10 bg-gradient-to-br from-white via-pink-50 to-white p-8 sm:p-10 rounded-full shadow-xl shadow-pink-300/40 border-3 sm:border-4 border-pink-200 group-hover:border-rose-300 transition-all duration-500">
               <motion.div
-                animate={{ 
+                animate={{
                   scale: isHovering ? [1, 1.12, 1] : [1, 1.04, 1]
                 }}
                 transition={{
@@ -270,7 +270,7 @@ export default function Landing() {
             </div>
 
             {/* Single pulse ring for performance */}
-            <motion.span 
+            <motion.span
               className="absolute inset-0 rounded-full bg-gradient-to-r from-pink-400/20 to-rose-400/20 will-change-transform"
               animate={{ scale: [1, 1.4], opacity: [0.4, 0] }}
               transition={{ duration: 2, repeat: Infinity, ease: "easeOut" }}
@@ -304,7 +304,7 @@ export default function Landing() {
           >
             Click the heart when you're ready…
           </motion.p>
-          
+
           <p className="text-pink-500/60 text-xs sm:text-sm italic">
             (Some feelings are too precious to rush)
           </p>

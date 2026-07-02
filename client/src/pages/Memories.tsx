@@ -4,6 +4,12 @@ import { Loader2, Heart, Sparkles, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { useEffect, memo } from "react";
+import dreamImg from '../photos/dream.jpg';
+import everyMomentsImg from '../photos/everymoment.jpg';
+import foreverImg from '../photos/forever.jpg';
+import everythingImg from '../photos/everything.jpg';
+import loveImg from '../photos/love.jpg';
+import beautifulImg from '../photos/beauty.jpg';
 
 // Memoized loading spinner
 const LoadingSpinner = memo(() => (
@@ -76,50 +82,41 @@ export default function Memories() {
   const displayMemories = (memories && memories.length > 0) ? memories : [
     {
       id: 1,
-      url: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=800&q=80",
+      url: dreamImg,
       type: "image",
-      caption: "The way you smile",
-      date: "Always",
+
       rotation: -2
     },
     {
       id: 2,
-      url: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=800&q=80",
+      url: foreverImg,
       type: "image",
-      caption: "Beautiful moments",
-      date: "Spring 2023",
+
       rotation: 3
     },
     {
       id: 3,
-      url: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=800&q=80",
+      url: everythingImg,
       type: "image",
-      caption: "Never letting go",
-      date: "Forever",
       rotation: -4
     },
     {
       id: 4,
-      url: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=800&q=80",
+      url: loveImg,
       type: "image",
-      caption: "Chasing sunsets",
-      date: "Summer Vacation",
+
       rotation: 2
     },
     {
       id: 5,
-      url: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=800&q=80",
+      url: beautifulImg,
       type: "image",
-      caption: "Surprises",
-      date: "Your Birthday",
       rotation: 5
     },
     {
       id: 6,
-      url: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=800&q=80",
+      url: everyMomentsImg,
       type: "image",
-      caption: "Coffee dates",
-      date: "Every Weekend",
       rotation: -3
     }
   ];
@@ -128,10 +125,10 @@ export default function Memories() {
     <div className="min-h-screen bg-gradient-to-br from-rose-50 via-pink-50 to-purple-50 relative overflow-hidden">
       {/* Simplified background effects */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-pink-200/20 via-transparent to-transparent pointer-events-none" />
-      
+
       {/* Single optimized glow */}
       <motion.div
-        animate={{ 
+        animate={{
           scale: [1, 1.1, 1],
           opacity: [0.1, 0.18, 0.1],
         }}
@@ -251,8 +248,8 @@ export default function Memories() {
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "100px", amount: 0.1 }}
-              transition={{ 
-                duration: 0.6, 
+              transition={{
+                duration: 0.6,
                 delay: index * 0.1,
                 ease: "easeOut"
               }}

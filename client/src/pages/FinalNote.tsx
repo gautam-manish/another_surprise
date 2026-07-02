@@ -67,22 +67,22 @@ export default function FinalNote() {
     window.scrollTo({ top: 0, behavior: "instant" });
   }, []);
 
-  const fullText = "Loving you is not something I do—it's who I am. In every breath, every silence, every tomorrow, it's you. Happy Valentine's Day to the one my heart chose long before I ever understood love.";
+  const fullText = "Loving you isn't something I do, it's who I am. In every breath, every silence, every dream of tomorrow, it's always you. You have become the calm in my chaos, the smile behind my happiest moments, and the home my heart never knew it was searching for. If life gives me a thousand reasons to smile, you'll always be my favorite one. No matter where time takes us, my heart will keep choosing you, over and over again, without hesitation. You are, and always will be, the most beautiful part of my story. ❤️";
 
   // Optimized typing effect
   useEffect(() => {
     if (isLoading) return;
-    
+
     let index = 0;
     const typingSpeed = 35; // Slightly faster for better UX
-    
+
     const timer = setInterval(() => {
       if (index >= fullText.length) {
         clearInterval(timer);
         setIsTypingComplete(true);
         return;
       }
-      
+
       setDisplayedText(fullText.slice(0, index + 1));
       index++;
     }, typingSpeed);
@@ -154,7 +154,7 @@ export default function FinalNote() {
               </motion.div>
 
               <h1 className="font-handwriting text-2xl sm:text-3xl md:text-4xl text-transparent bg-clip-text bg-gradient-to-r from-amber-700 via-rose-600 to-pink-600">
-                My Dearest {name || "Love"}
+                My Lifeline, My Everything
               </h1>
 
               <div className="flex items-center justify-center gap-2">
@@ -211,7 +211,7 @@ export default function FinalNote() {
               </div>
 
               <p className="font-handwriting text-xl sm:text-2xl md:text-3xl text-transparent bg-clip-text bg-gradient-to-r from-rose-600 to-pink-600">
-                Forever Yours
+                Forever Yours ❤️
               </p>
 
               <motion.div
@@ -222,9 +222,9 @@ export default function FinalNote() {
                 className="flex items-center justify-end gap-2"
               >
                 <Sparkles className="w-3 h-3 sm:w-4 sm:h-4 text-pink-400/60" />
-                <span className="font-serif text-xs sm:text-sm text-gray-500 italic">
+                {/* <span className="font-serif text-xs sm:text-sm text-gray-500 italic">
                   Valentine's Day {new Date().getFullYear()}
-                </span>
+                </span> */}
               </motion.div>
             </motion.div>
 
@@ -262,9 +262,9 @@ export default function FinalNote() {
             transition={{ duration: 2.5, repeat: Infinity }}
             className="font-handwriting text-base sm:text-lg md:text-xl text-pink-600"
           >
-            Happy Valentine's Day ♡
+            I love you ♡
           </motion.p>
-          
+
           <p className="text-xs sm:text-sm text-gray-500 italic">
             Made with love, just for you
           </p>
